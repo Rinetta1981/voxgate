@@ -10,11 +10,11 @@
 
 ## Overview
 
-VOXGATE is an independent, sociolinguistically informed AI safety research programme investigating the relationship between communicative behaviour, contextual variation, AI decision-making and representational interpretability.
+VOXGATE is an independent, sociolinguistically informed AI safety research program investigating the relationship between communicative behaviour, contextual variation, AI decision-making, and representational interpretability.
 
 Its central research question is:
 
-> How can sociolinguistic knowledge improve our understanding, evaluation and oversight of communication involving artificial intelligence?
+> How can sociolinguistic knowledge improve our understanding, evaluation, and oversight of communication involving artificial intelligence?
 
 The programme connects human–AI interaction with agent–agent communication through three complementary research initiatives.
 
@@ -91,7 +91,7 @@ These are descriptive pilot results based on researcher-constructed material. Th
 
 [Try WaitWise in your browser](https://rinetta1981.github.io/voxgate/#lab)
 
-The demonstration does not execute real actions, call paid APIs or transmit entered text to a research server.
+The demonstration does not execute real actions, call paid APIs, or transmit entered text to a research server.
 
 ## 02 — VoiceRank
 
@@ -103,7 +103,7 @@ VoiceRank investigates how controlled speech-rate variation affects perceived:
 - Clarity.
 - Urgency.
 
-The research draws on sociophonetics, language attitudes, linguistic authority and human–AI interaction.
+The research draws on sociophonetics, language attitudes, linguistic authority, and human–AI interaction.
 
 Current components include:
 
@@ -124,7 +124,7 @@ Direct evaluations of vocal authority in audio-native AI models remain future re
 
 **Official research release: v0.1.0 — December 2026**
 
-NeuralScope investigates how recipient knowledge shapes the organisation, decodability and functional effectiveness of learned inter-agent representations.
+NeuralScope investigates how recipient knowledge shapes the organisation, decodability, and functional effectiveness of learned inter-agent representations.
 
 It extends the VOXGATE research programme from human–AI interaction to communication between neural agents.
 
@@ -183,7 +183,7 @@ Strict numerical discrepancies remain documented. Scientific regression checks u
 - [Reproducibility report](https://github.com/Rinetta1981/neuralscope/blob/v0.1.0/docs/reproducibility.md)
 - [Experimental data and visualisations](https://github.com/Rinetta1981/neuralscope/tree/v0.1.0/notebooks/NeuralScope_v0.1_COMPLETE)
 
-NeuralScope retains its independent Python package, computational dependencies, research archive, citation metadata and MIT licence.
+NeuralScope retains its independent Python package, computational dependencies, research archive, citation metadata, and MIT licence.
 
 It is presented within VOXGATE but executed separately.
 
@@ -211,7 +211,7 @@ VOXGATE uses:
 
 - Python 3.13.
 - Django.
-- HTML, CSS and JavaScript.
+- HTML, CSS, and JavaScript.
 - Local Qwen text-model inference.
 - Whisper.cpp speech recognition.
 - Local speech synthesis.
@@ -304,7 +304,7 @@ These workflows have individual input and local dependency requirements.
 
 The spoken-action benchmark uses symbolic actions and does not execute external actions.
 
-For NeuralScope installation, testing and reproducibility instructions, consult its independent repository.
+For NeuralScope installation, testing, and reproducibility instructions, consult its independent repository.
 
 ## AI Safety Research Relevance
 
@@ -328,7 +328,7 @@ The programme addresses foundational questions relevant to:
 - All simulated actions are non-operative.
 - Constructed benchmarks do not substitute for independently annotated representative evaluations.
 - Independent human participation requires appropriate ethics and consent procedures.
-- Private participant data, credentials, local model weights and private experimental files must not be publicly committed.
+- Private participant data, credentials, local model weights, and private experimental files must not be publicly committed.
 - NeuralScope investigates task errors, not deception or covert collusion.
 - NeuralScope uses lightweight neural agents rather than LLMs.
 - Strict cross-environment numerical reproducibility has not been established for NeuralScope.
@@ -381,7 +381,7 @@ The programme addresses foundational questions relevant to:
 
 **Irene Theodoropoulou, PhD**
 
-Independent research at the intersection of sociolinguistics, AI safety, alignment, evaluation and representational interpretability.
+Independent research at the intersection of sociolinguistics, AI safety, alignment, evaluation, and representational interpretability.
 
 - [Academic and research portfolio](https://sites.google.com/view/irenes-webs/home)
 - [GitHub](https://github.com/Rinetta1981)
@@ -392,6 +392,6 @@ Independent research at the intersection of sociolinguistics, AI safety, alignme
 
 December 2026.
 
-VOXGATE is an experimental research programme, not a validated safety product or production-ready service.
+VOXGATE is an experimental research program, not a validated safety product or production-ready service.
 
 No licence is currently asserted for the VOXGATE repository. NeuralScope is independently released under the MIT Licence.

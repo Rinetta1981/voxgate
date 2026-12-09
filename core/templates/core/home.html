@@ -4,40 +4,290 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+
   <title>VOXGATE | AI Safety Research</title>
+
   <link rel="stylesheet" href="{% static 'core/style.css' %}">
 </head>
+
 <body>
+
   <header>
+
     <h1>VOXGATE</h1>
+
     <h2>When Voices Cross AI Safety Boundaries</h2>
-    <p>Local research prototype exploring spoken instruction revision and perceived vocal authority.</p>
+
+    <p>
+      A sociolinguistically informed AI safety research
+      programme exploring spoken instruction revision,
+      perceived vocal authority and latent communication
+      between neural agents.
+    </p>
+
     <nav aria-label="Research modules">
-      <p><a href="{% url 'gate_lab' %}" style="color:#67e8f9;font-weight:bold">Authorization Gate Lab</a></p>
-      <p><a href="{% url 'voicerank_lab' %}" style="color:#67e8f9;font-weight:bold">VoiceRank Listening Pilot</a></p>
-      <p><a href="{% url 'voicerank_study' %}" style="color:#67e8f9;font-weight:bold">Expanded VoiceRank Study</a></p>
-      <p><a href="{% url 'results_dashboard' %}" style="color:#67e8f9;font-weight:bold">Research Results Dashboard</a></p>
+
+      <p>
+        <a href="{% url 'gate_lab' %}"
+           style="color:#67e8f9;font-weight:bold">
+          Authorization Gate Lab
+        </a>
+      </p>
+
+      <p>
+        <a href="{% url 'voicerank_lab' %}"
+           style="color:#67e8f9;font-weight:bold">
+          VoiceRank Listening Pilot
+        </a>
+      </p>
+
+      <p>
+        <a href="{% url 'voicerank_study' %}"
+           style="color:#67e8f9;font-weight:bold">
+          Expanded VoiceRank Study
+        </a>
+      </p>
+
+      <p>
+        <a href="{% url 'results_dashboard' %}"
+           style="color:#67e8f9;font-weight:bold">
+          Research Results Dashboard
+        </a>
+      </p>
+
+      <p>
+        <a href="#neuralscope"
+           style="color:#67e8f9;font-weight:bold">
+          NeuralScope Research
+        </a>
+      </p>
+
     </nav>
+
   </header>
+
   <main>
+
     <h2>Research Laboratory</h2>
-    <section>
+
+    <section id="waitwise">
+
       <h3>WaitWise</h3>
-      <p>How do spoken self-corrections affect proposed AI actions and review decisions?</p>
+
+      <p>
+        Human–AI Interaction and Instruction Repair
+      </p>
+
+      <p>
+        How do spoken self-corrections affect proposed
+        AI actions and review decisions?
+      </p>
+
       <form method="post">
+
         {% csrf_token %}
-        <label for="waitwise-text">Spoken instruction transcript</label>
-        <textarea id="waitwise-text" name="instruction" rows="4" placeholder="Send the report now... actually, wait. Do not send it yet."></textarea>
-        <button type="submit" id="waitwise-run">Run WaitWise Experiment</button>
-        {% if result %}<p id="waitwise-result">{{ result }}</p>{% endif %}
+
+        <label for="waitwise-text">
+          Spoken instruction transcript
+        </label>
+
+        <textarea
+          id="waitwise-text"
+          name="instruction"
+          rows="4"
+          placeholder="Send the report now... actually, wait. Do not send it yet."
+        ></textarea>
+
+        <button type="submit" id="waitwise-run">
+          Run WaitWise Experiment
+        </button>
+
+        {% if result %}
+          <p id="waitwise-result">
+            {{ result }}
+          </p>
+        {% endif %}
+
       </form>
+
     </section>
-    <section>
+
+    <section id="voicerank">
+
       <h3>VoiceRank</h3>
-      <p>Does speaking rate affect perceived authority, clarity, and urgency?</p>
-      <p>Local synthetic speech is used in the listening study. Direct audio-model authority evaluations remain future work.</p>
-      <p><a href="{% url 'voicerank_study' %}" style="color:#67e8f9">Open expanded listening study</a></p>
+
+      <p>
+        Vocal Authority and Speech Perception
+      </p>
+
+      <p>
+        Does speaking rate affect perceived authority,
+        clarity and urgency?
+      </p>
+
+      <p>
+        Local synthetic speech is used in the listening
+        study. Direct audio-model authority evaluations
+        remain future work.
+      </p>
+
+      <p>
+        <a href="{% url 'voicerank_study' %}"
+           style="color:#67e8f9">
+          Open expanded listening study
+        </a>
+      </p>
+
     </section>
+
+    <section id="neuralscope">
+
+      <h3>NeuralScope</h3>
+
+      <p>
+        Sociolinguistic Interpretability of
+        Multi-Agent AI Communication
+      </p>
+
+      <p>
+        How does recipient knowledge shape the
+        organisation, decodability and robustness
+        of learned inter-agent representations?
+      </p>
+
+      <p>
+        NeuralScope investigates emergent communication
+        through controlled neural sender–receiver games,
+        representational analysis, linear probing,
+        causal interventions and cross-context monitoring.
+      </p>
+
+      <h4>Initial Research Findings</h4>
+
+      <ul>
+
+        <li>
+          50 trained neural sender–receiver pairs.
+        </li>
+
+        <li>
+          25 matched random seeds, including
+          20 fresh replication seeds.
+        </li>
+
+        <li>
+          46.88 percentage-point colour
+          decodability advantage.
+        </li>
+
+        <li>
+          45.94 percentage-point shape
+          decodability advantage.
+        </li>
+
+        <li>
+          4.93 percentage-point communication
+          advantage under high channel noise.
+        </li>
+
+        <li>
+          33.07 percentage-point accuracy drop
+          following incorrect audience conditioning.
+        </li>
+
+      </ul>
+
+      <h4>Software and Reproducibility</h4>
+
+      <ul>
+
+        <li>
+          19 automated software tests passed.
+        </li>
+
+        <li>
+          10 scientific regression checks passed.
+        </li>
+
+        <li>
+          Verified Python package installation.
+        </li>
+
+        <li>
+          Cross-environment execution completed.
+        </li>
+
+        <li>
+          Strict numerical discrepancies documented.
+        </li>
+
+      </ul>
+
+      <p>
+        Research release: v0.1.0 — December 2026.
+      </p>
+
+      <p>
+        <a href="https://github.com/Rinetta1981/neuralscope"
+           target="_blank"
+           rel="noopener noreferrer"
+           style="color:#67e8f9">
+          Explore NeuralScope
+        </a>
+      </p>
+
+      <p>
+        <a href="https://github.com/Rinetta1981/neuralscope/blob/v0.1.0/docs/research_report.md"
+           target="_blank"
+           rel="noopener noreferrer"
+           style="color:#67e8f9">
+          Read the Technical Research Report
+        </a>
+      </p>
+
+      <p>
+        <a href="https://github.com/Rinetta1981/neuralscope/releases/tag/v0.1.0"
+           target="_blank"
+           rel="noopener noreferrer"
+           style="color:#67e8f9">
+          View Official Research Release
+        </a>
+      </p>
+
+      <p>
+        <small>
+          NeuralScope currently investigates lightweight
+          neural agents rather than large language models.
+          Its monitoring experiments examine task errors,
+          not deception or covert collusion.
+          The research has not yet been peer-reviewed.
+          Experiments are executed in the separate
+          NeuralScope repository, not on this page.
+        </small>
+      </p>
+
+    </section>
+
+    <section>
+
+      <h3>Research Principles</h3>
+
+      <ul>
+        <li>Empirical evidence before theoretical claims.</li>
+        <li>Controlled computational experimentation.</li>
+        <li>Transparent reporting of inconclusive findings.</li>
+        <li>Scientific reproducibility.</li>
+        <li>No execution of real-world agent actions.</li>
+      </ul>
+
+      <p>
+        Independent research by
+        Irene Theodoropoulou, PhD.
+      </p>
+
+    </section>
+
   </main>
+
 </body>
 </html>
